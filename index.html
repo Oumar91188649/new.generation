@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEW GENERATION - Club sportif de football">
+  <title>NEW GENERATION | Club sportif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil"><span class="brand-mark">NG</span><span>NEW <b>GENERATION</b><small>CLUB SPORTIF · FOOTBALL</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">☰</button>
+    <nav id="mainNav">
+      <a href="#accueil">Accueil</a><a href="#joueurs">Joueurs</a><a href="#videos">Vidéos</a>
+      <a href="#entrainements">Entraînements</a><a href="#conseil">Conseils</a><a href="#communication">Communication</a>
+      <button class="nav-admin" id="openAdmin">Administration</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <span class="eyebrow">DISCIPLINE · PASSION · PERFORMANCE</span>
+        <h1>ENSEMBLE,<br><em>PLUS LOIN.</em></h1>
+        <p>Former les talents, développer les compétences et construire les champions de demain.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#entrainements">Découvrir le programme</a><a class="btn btn-ghost" href="#joueurs">Notre équipe <span>↗</span></a></div>
+      </div>
+      <div class="hero-note"><strong>01</strong><span>UN CLUB<br>UNE AMBITION</span></div>
+    </section>
+
+    <section class="stats wrap">
+      <div><strong>NEW</strong><span>Une nouvelle génération</span></div>
+      <div><strong>TEAM</strong><span>Esprit collectif</span></div>
+      <div><strong>PROGRESS</strong><span>Progresser chaque jour</span></div>
+    </section>
+
+    <section class="section wrap" id="joueurs">
+      <div class="section-heading"><div><span class="eyebrow">L'EFFECTIF</span><h2>NOS <em>JOUEURS</em></h2></div><p>Découvrez les membres de notre équipe et leurs profils sportifs.</p></div>
+      <div class="player-grid" id="playersGrid"><div class="empty-state">Les fiches des joueurs apparaîtront ici après leur ajout par l'administrateur.</div></div>
+    </section>
+
+    <section class="video-section" id="videos">
+      <div class="wrap">
+        <div class="section-heading light"><div><span class="eyebrow">IMAGES DU CLUB</span><h2>LE FOOTBALL <em>EN ACTION</em></h2></div><p>Retrouvez nos matchs, nos séances et nos meilleurs moments.</p></div>
+        <div class="video-grid" id="videosGrid"><div class="empty-state dark-empty">Les vidéos seront publiées ici par l'administrateur.</div></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="entrainements">
+      <div class="section-heading"><div><span class="eyebrow">PROGRESSION</span><h2>PROGRAMME <em>D'ENTRAÎNEMENT</em></h2></div><p>Un travail structuré pour progresser individuellement et collectivement.</p></div>
+      <div id="trainingList" class="training-list">
+        <article class="training-card"><span class="day">01</span><div><h3>Technique individuelle</h3><p>Conduite de balle, contrôle orienté, passes courtes et jonglerie.</p><small>Exemple de séance · 20 min d'échauffement, 30 min d'ateliers, 15 min de jeu.</small></div></article>
+        <article class="training-card"><span class="day">02</span><div><h3>Condition physique</h3><p>Endurance, coordination, vitesse et mobilité, adaptés à l'âge et au niveau.</p><small>Exemple de séance · Intensité progressive et récupération encadrée.</small></div></article>
+        <article class="training-card"><span class="day">03</span><div><h3>Tactique collective</h3><p>Placement, transitions, conservation du ballon et communication sur le terrain.</p><small>Exemple de séance · Situations réduites et match d'application.</small></div></article>
+      </div>
+    </section>
+
+    <section class="advice-section" id="conseil">
+      <div class="wrap advice-layout">
+        <div><span class="eyebrow">ACCOMPAGNEMENT</span><h2>LE BON CONSEIL<br><em>AU BON MOMENT.</em></h2><p>Un espace de référence pour accompagner les joueurs sur le plan sportif et pédagogique.</p></div>
+        <div class="advice-cards">
+          <article><span>01 / SPORTIF</span><h3>Conseiller sportif</h3><p>Conseils sur la technique, la tactique, la préparation physique, la récupération et l'esprit d'équipe.</p></article>
+          <article><span>02 / PÉDAGOGIQUE</span><h3>Conseiller pédagogique</h3><p>Organisation du travail, discipline, objectifs de progression, comportement et équilibre entre sport et études.</p></article>
+          <p class="advice-footnote">Les conseils publiés ici sont des repères généraux. Le coach adapte les exercices à l'âge, au niveau et à la condition de chaque joueur.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="communication">
+      <div class="section-heading"><div><span class="eyebrow">RESTONS CONNECTÉS</span><h2>ESPACE <em>COMMUNICATION</em></h2></div><p>Consultez les annonces et les conseils partagés par les coachs et les clubs partenaires.</p></div>
+      <div id="messagesList" class="messages-list"><div class="empty-state">Les communications publiées apparaîtront ici.</div></div>
+      <div class="contact-strip"><div><span class="eyebrow">PARTAGE & CONTACT</span><h3>Le football nous rassemble.</h3><p>Partagez la page du club avec votre équipe sur WhatsApp.</p></div><button class="btn btn-whatsapp" id="shareClub">Partager sur WhatsApp ↗</button></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#accueil"><span class="brand-mark">NG</span><span>NEW <b>GENERATION</b><small>CLUB SPORTIF · FOOTBALL</small></span></a><p>© <span id="year"></span> NEW GENERATION. Tous droits réservés.</p><a href="#accueil">Retour en haut ↑</a></footer>
+
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <section class="admin-modal">
+      <button class="modal-close" id="closeAdmin" aria-label="Fermer">×</button>
+      <div id="loginPanel">
+        <span class="eyebrow">ESPACE SÉCURISÉ</span><h2>ADMINISTRATION</h2><p>Connectez-vous pour gérer le contenu du club.</p>
+        <form id="loginForm"><label>Mot de passe administrateur<input type="password" id="adminPassword" required autocomplete="current-password"></label><button class="btn btn-primary" type="submit">Se connecter</button><p class="form-feedback" id="loginFeedback"></p></form>
+      </div>
+      <div id="dashboardPanel" hidden>
+        <span class="eyebrow">GESTION DU CLUB</span><h2>TABLEAU DE BORD</h2>
+        <button class="logout" id="logoutBtn">Déconnexion</button>
+        <div class="admin-tabs"><button class="active" data-tab="playerTab">Joueurs</button><button data-tab="videoTab">Vidéos</button><button data-tab="trainingTab">Entraînements</button><button data-tab="messageTab">Communications</button></div>
+        <div class="admin-pane active" id="playerTab"><h3>Ajouter un joueur</h3><form id="playerForm" class="admin-form"><label>Nom complet<input name="name" required></label><div class="form-row"><label>Poste<input name="position" placeholder="Attaquant, gardien…"></label><label>Numéro<input name="number" type="number" min="1" max="99"></label></div><label>Présentation<textarea name="bio" rows="2"></textarea></label><label>Photo du joueur<input name="photo" type="file" accept="image/*" required></label><button class="btn btn-primary">Ajouter le joueur</button><p class="form-feedback" id="playerFeedback"></p></form><div id="adminPlayers" class="admin-items"></div></div>
+        <div class="admin-pane" id="videoTab"><h3>Ajouter une vidéo</h3><form id="videoForm" class="admin-form"><label>Titre<input name="title" required></label><label>Lien vidéo (YouTube ou URL publique)<input name="url" type="url" required placeholder="https://…"></label><label>Description<input name="description"></label><button class="btn btn-primary">Publier la vidéo</button><p class="form-feedback" id="videoFeedback"></p></form><div id="adminVideos" class="admin-items"></div></div>
+        <div class="admin-pane" id="trainingTab"><h3>Ajouter une séance</h3><form id="trainingForm" class="admin-form"><label>Titre de la séance<input name="title" required></label><label>Jour / durée<input name="schedule" placeholder="Mardi · 16h00–18h00"></label><label>Objectifs et déroulement<textarea name="details" rows="4" required></textarea></label><button class="btn btn-primary">Ajouter la séance</button><p class="form-feedback" id="trainingFeedback"></p></form><div id="adminTrainings" class="admin-items"></div></div>
+        <div class="admin-pane" id="messageTab"><h3>Publier une communication</h3><form id="messageForm" class="admin-form"><label>Destinataire / catégorie<input name="audience" placeholder="Tous les joueurs, Coach, Club partenaire…"></label><label>Message ou conseil<textarea name="content" rows="4" required></textarea></label><button class="btn btn-primary">Publier</button><p class="form-feedback" id="messageFeedback"></p></form><div id="adminMessages" class="admin-items"></div></div>
+      </div>
+    </section>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

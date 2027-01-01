@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+backend/new_generation.db
+backend/uploads/*
+!.gitkeep
+.env
